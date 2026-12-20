@@ -1,0 +1,96 @@
+{
+  "plain.png": {
+    "all": [
+      "Quarterly Report",
+      "Revenue increased by twelve percent this quarter.",
+      "Customer retention remained stable across regions.",
+      "The new onboarding flow reduced churn noticeably.",
+      "Confidential - internal use only"
+    ]
+  },
+  "highlights.png": {
+    "blue": [
+      "Alpha budget approved by finance",
+      "Delta hiring plan under review"
+    ],
+    "yellow": [
+      "Gamma vendor contract signed",
+      "Zeta offsite booked in Lisbon"
+    ],
+    "all": [
+      "Meeting notes for Monday",
+      "Alpha budget approved by finance",
+      "Beta launch moved to March",
+      "Gamma vendor contract signed",
+      "Delta hiring plan under review",
+      "Epsilon audit scheduled next week",
+      "Zeta offsite booked in Lisbon"
+    ]
+  },
+  "colortext.png": {
+    "blue_highlight": [
+      "Highlighted in blue marker"
+    ]
+  },
+  "corners.png": {
+    "all": [
+      "TOPLEFT",
+      "TOPRIGHT",
+      "BOTTOMLEFT",
+      "BOTTOMRIGHT",
+      "CENTER"
+    ]
+  },
+  "circle.png": {
+    "circled": [
+      "Refund pending"
+    ],
+    "all": [
+      "Invoice 4471",
+      "Order shipped",
+      "Refund pending",
+      "Account verified",
+      "Ticket closed"
+    ]
+  },
+  "structured.png": {
+    "emails": [
+      "jane.miller@acme-corp.com",
+      "help@example.org"
+    ],
+    "phones": [
+      "(415) 555-0132"
+    ],
+    "dates": [
+      "2026-03-14"
+    ],
+    "urls": [
+      "https://www.example.com/pricing"
+    ],
+    "currency": [
+      "$1,249.50"
+    ],
+    "all": [
+      "Contact: Jane Miller",
+      "jane.miller@acme-corp.com",
+      "Phone: (415) 555-0132",
+      "Support: help@example.org",
+      "Invoice date: 2026-03-14",
+      "Total due: $1,249.50",
+      "Visit https://www.example.com/pricing",
+      "Order ID: 88421907"
+    ]
+  },
+  "combined.png": {
+    "yellow_bottom": [
+      "Bottom yellow target one",
+      "Bottom yellow target two"
+    ]
+  },
+  "degraded.png": {
+    "all": [
+      "Low contrast sample text",
+      "Second faint line of words"
+    ]
+  }
+}
